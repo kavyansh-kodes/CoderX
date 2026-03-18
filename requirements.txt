@@ -1,0 +1,9 @@
+# Python packages used in making :
+streamlit
+openai
+numpy
+pandas
+scikit-learn
+requests
+python-dotenv
+joblib
