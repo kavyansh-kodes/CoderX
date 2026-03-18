@@ -71,7 +71,7 @@ def Prompts(chunks,question):
     return prompt
 
 def ask_assistant(question):
-    top_results = 2
+    top_results = 3
     ques_embeddings = np.array(create_embeddings([question])[0]).flatten()
     print(type(ques_embeddings))
     similarities = cosine_similarity(emb_matrix,[ques_embeddings]).flatten()
